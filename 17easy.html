@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>17easy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 40px;
+        }
+
+        
+        ul.nav {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        ul.nav li {
+            position: relative;
+            background-color: #333;
+            padding: 10px 15px;
+            color: white;
+            cursor: pointer;
+        }
+
+        
+        ul.dropdown {
+            list-style: none;
+            padding: 0;
+            position: absolute;
+            top: 40px;
+            left: 0;
+            display: none;
+            background-color: #555;
+        }
+
+        ul.dropdown li {
+            padding: 10px;
+            width: 120px;
+        }
+
+        ul.nav li:hover .dropdown {
+            display: block;
+        }
+
+        
+        .tooltip {
+            position: relative;
+            display: inline-block;
+            margin-top: 40px;
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        .tooltip-text {
+            visibility: hidden;
+            position: absolute;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            border-radius: 5px;
+            top: -35px;
+            left: 0;
+        }
+
+        
+        .tooltip:hover .tooltip-text {
+            visibility: visible;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li>
+            Menu
+            <ul class="dropdown">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </li>
+        <li>Services</li>
+        <li>Help</li>
+    </ul>
+
+    <div class="tooltip">
+        Hover me
+        <div class="tooltip-text">This is a tooltip</div>
+    </div>
+
+</body>
+</html>
